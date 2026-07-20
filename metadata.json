@@ -1,0 +1,8 @@
+{
+  "name": "MountainCamp Vans",
+  "description": "A premium campervan booking and AI-powered trip planning web application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
